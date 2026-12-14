@@ -1,0 +1,20 @@
+{
+  "name": "virtual-tryon-salon-3d",
+  "private": true,
+  "type": "module",
+  "description": "Virtual Try-On Salon 3D (Three.js) — Final Project Grafika Komputer",
+  "scripts": {
+    "start": "npx serve .",
+    "bake": "node tools/bake-hair.mjs",
+    "guides": "node tools/export-guides.mjs",
+    "hair": "npm run guides && python3 blender/build_hair.py && python3 blender/export_glb.py && npm run bake"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.7",
+    "meshoptimizer": "^0.25.0",
+    "three": "0.187.0"
+  }
+}
