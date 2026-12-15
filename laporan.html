@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tentang proyek | Virtual Try-On Salon 3D</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23f4b6c2%22/%3E%3Cpath d=%22M6 10h20v13H6zM6 10l10 8 10-8%22 fill=%22none%22 stroke=%22%233a2530%22 stroke-width=%222%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/laporan.css">
+</head>
+<body>
+<div id="env" aria-hidden="true"><div class="mail"><div class="back"></div><div class="letter"><b>Laporan akhir</b>Kelompok 4, Kelas E<br>Grafika Komputer ITS</div><div class="front"></div><div class="flap"></div></div></div>
+<div class="wrap">
+  <div class="bar-top">
+    <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5L20 20M8.5 15.5L20 4"/></svg><span id="salonName">Salon</span><small id="salonCity"></small></div>
+    <a class="btn dark" href="index.html"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>Kembali ke aplikasi</a>
+  </div>
+  <h1>Tentang proyek ini</h1>
+  <p class="mut" style="max-width:680px">Virtual Try-On Salon 3D adalah final project Grafika Komputer, Kelas E Kelompok 4, Departemen Teknik Informatika ITS Surabaya, 2026. Dosen pengampu: Wijayanti Nurul Khotimah, S.Kom., M.Sc., Ph.D.</p>
+  <div class="links"><a class="btn" href="https://github.com/K-naulita/Virtual-Salon-Grafkom" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://its.id/m/VideoDemoFPGrafkom_VirtualSalon" target="_blank" rel="noopener">Video demo</a><a class="btn" href="index.html">Coba aplikasinya</a></div>
+  <div class="nums"><button class="stat" type="button" data-go="p-obj"><span class="ic cube" aria-hidden="true"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></span><b data-n="32" data-s="">32</b><span class="lb">objek</span></button><button class="stat" type="button" data-go="p-fit"><span class="ic menu" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i></span><b data-n="28" data-s="">28</b><span class="lb">menu dan fitur</span></button><button class="stat" type="button" data-go="konsep"><span class="ic orb" aria-hidden="true"></span><b data-n="4" data-s="">4</b><span class="lb">konsep grafika</span></button><div class="stat"><span class="ic skin" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span><b data-n="35" data-s="">35</b><span class="lb">warna kulit</span></div><button class="stat" type="button" data-go="p-tim"><span class="ic ring" aria-hidden="true"></span><b data-n="25" data-s="%">25%</b><span class="lb">kontribusi tiap anggota</span></button></div>
+
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-p="p-ring" aria-selected="true">Ringkasan</button><button role="tab" data-p="p-obj" aria-selected="false">Objek</button><button role="tab" data-p="p-fit" aria-selected="false">Menu dan fitur</button><button role="tab" data-p="p-tim" aria-selected="false">Tim</button>
+  </div>
+
+  <section class="panel" id="p-ring">
+    <div class="two" style="margin-top:20px">
+      <div><h2 style="margin-top:0">Get to know Virtual Try-On Salon</h2>
+        <p>Aplikasi web tempat pelanggan salon mencoba gaya rambut, warna, dan bentuk wajah pada avatar 3D sebelum datang ke salon. Estimasi biaya dihitung dari pilihan, lalu pesan booking dibuat ke WhatsApp salon. Pelanggan juga bisa menyalakan kamera supaya rambut 3D menempel di kepalanya. Jalan di browser tanpa instalasi dan tanpa akun.</p>
+        <dl style="margin-top:14px"><dt>Kelas / kelompok</dt><dd>E / 4</dd><dt>Bahasa / library</dt><dd>JavaScript (ES module), Three.js r187, shader GLSL, MediaPipe Face Mesh, Blender (Python bpy), glTF dengan kompresi Meshopt</dd><dt>Platform</dt><dd>Browser di laptop dan HP. Mode kamera butuh HTTPS atau localhost.</dd><dt>Mitra</dt><dd>Focus Salon</dd></dl></div>
+      <div><h2 style="margin-top:0">Latar belakang</h2>
+        <p>Pelanggan sering ragu memilih potongan atau warna karena sulit membayangkan hasilnya, dan baru tahu biaya setelah sampai di salon. Bagi salon kecil, itu berarti konsultasi lama dan keputusan tertunda.</p>
+        <p>Aplikasi ini menjawab dua-duanya: mencoba pada avatar 360°, melihat estimasi biaya yang berubah mengikuti pilihan, lalu booking lewat WhatsApp.</p>
+        <p class="mut sm" style="margin-bottom:6px">Harga contoh</p>
+        <div class="row">Potong dan styling<i></i>Rp20.000 – Rp35.000</div><div class="row">Pewarnaan (menurut panjang)<i></i>Rp100.000 – Rp200.000</div><div class="row">Gradasi warna<i></i>Rp200.000</div>
+        <p class="mut sm" style="margin-top:10px">Nama salon, nomor WhatsApp, dan harga ada di satu berkas, <code>src/config.js</code>. Harganya masih harga contoh.</p></div>
+    </div>
+    <h2>Konsep grafika yang diterapkan</h2><div id="konsep"></div>
+    <h2>Alur navigasi menu</h2>
+    <div class="tur">
+      <div class="layar" id="layar"><img id="turImg" alt=""><img id="turImg2" alt=""><i id="titik" aria-hidden="true"></i></div>
+      <div class="langkah" id="nodes"></div>
+    </div>
+    <div class="tur-bawah"><button class="chip" type="button" id="turMain">Jeda</button><p class="mut" id="nodeHint" aria-live="polite"></p></div>
+  </section>
+
+  <section class="panel" id="p-obj" hidden>
+    <p class="mut" style="margin:20px 0 0;max-width:720px">32 objek: model, tekstur, latar, efek, dan huruf. Kode aplikasi didrafkan dengan bantuan Claude (Anthropic) lalu dimodifikasi tim, jadi model rambut dan shadernya dicatat sebagai Generate AI &amp; Edit. Panorama latar dibuat dengan Generate AI. Klik objek untuk melihat rinciannya.</p>
+    <div class="filters" id="fo-src"></div><div class="filters" style="margin-top:0" id="fo-pj"></div>
+    <div class="board"><div><div class="tiles" id="to"></div><p class="mut sm" id="co" style="margin-top:12px"></p></div><div class="slip" id="so"></div></div>
+  </section>
+
+  <section class="panel" id="p-fit" hidden>
+    <p class="mut" style="margin:20px 0 0;max-width:720px">28 menu dan fitur, warnanya menunjukkan penanggung jawab. Klik untuk melihat fungsi dan cara aksesnya.</p>
+    <div class="filters" id="ff"></div>
+    <div class="board"><div><div class="tiles" id="tf"></div><p class="mut sm" id="cf" style="margin-top:12px"></p></div><div class="slip" id="sf"></div></div>
+  </section>
+
+  <section class="panel" id="p-tim" hidden>
+    <p class="mut" style="margin:20px 0 12px">Klik nama anggota untuk menyorot bagiannya di peta tugas. Klik kotak nomor untuk loncat ke objek atau fiturnya.</p>
+    <div class="team" id="tim"></div>
+    <h2 style="margin-bottom:2px">Peta tugas</h2>
+    <p class="mut sm" style="margin:0">Objek (1–32)</p><div class="strip" id="mapo"></div>
+    <p class="mut sm" style="margin:0">Menu dan fitur (1–28)</p><div class="strip" id="mapf"></div>
+    <div class="leg" id="legt"></div>
+  </section>
+
+</div>
+
+<script type="module">
+import { SALON } from './src/config.js';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#salonName').textContent=SALON.name; $('#salonCity').textContent=SALON.city;
+const PJ=['Kartika','Safa','Devina','Via'];
+const SRC=[['Buat sendiri',22,'--c1'],['Download',3,'--c2'],['Generate AI',1,'--c3'],['Generate AI & Edit',6,'--c4']];
+// objek: nama | fungsi | sumber (0-3)
+const OBJ=`Kepala avatar|Kepala tempat rambut dan fitur wajah dipasang|0
+Telinga|Dua telinga di sisi kepala|0
+Rambut Panjang Curly|Rambut panjang ikal spiral (Rp45.000)|3
+Jubah salon|Jubah badan dengan kerah, Hitam Polos dan Batik Kawung|0
+Kursi salon|Kursi putar tempat avatar duduk|0
+Tekstur anyaman kain dan normal map|Detail serat pada jubah|0
+Hidung (6 preset)|Natural, Mancung, Lancip, Mungil, Ujung Bulat, Lebar|0
+Motif batik kawung|Motif prosedural pada jubah|0
+Shader rambut Kajiya-Kay|Kilau memanjang mengikuti helai, gradasi akar ke ujung|3
+Rambut Ponytail|Kuncir kuda tinggi, disisir ke belakang (Rp20.000)|3
+Kulit PBR dan normal map pori|Material kulit kepala, wajah, leher|0
+Palet 35 warna kulit|5 kelompok x 7 warna|0
+Pencahayaan 3 titik dan 2 preset|Key, fill, rim, hemisphere. Salon Hangat dan Studio Terang|0
+Environment map (IBL)|Sumber cahaya dan pantulan dari panorama|0
+Mulut (8 preset)|Natural, Tipis, Penuh, Senyum, Senyum Lebar, Mungil, Manyun, Lipstik Merah|0
+MediaPipe Face Mesh|Pelacak wajah 478 titik untuk mode cermin|1
+Rambut Bob|Bob sejajar dagu, ujung melengkung ke dalam (Rp30.000)|3
+6 preset bentuk wajah|Oval, Bulat, Hati, Kotak, Panjang, Berlian|0
+Alis (7 preset)|Natural, Lurus, Melengkung, Tebal, Tipis, Naik Tegas, Sendu|0
+Thumbnail katalog rambut (6)|Gambar kartu gaya rambut, WebP 320x320|0
+Thumbnail fitur wajah (30)|Gambar kartu bentuk wajah, mata, alis, hidung, mulut|0
+Latar video kamera|Video webcam sebagai latar mode cermin|0
+Lantai penerima bayangan|Bidang transparan yang hanya menampilkan bayangan|0
+Font Plus Jakarta Sans dan Fraunces|Huruf semua teks antarmuka|1
+Rambut Layer Sebahu|Layer sebahu, poni tirai (Rp35.000)|3
+Rambut Panjang Lurus|Panjang lurus, belahan tengah (Rp25.000)|3
+Occluder kepala (mode cermin)|Kepala, leher, jubah tak terlihat yang menutupi rambut di belakang kepala|0
+Mata (6 preset)|Natural, Bulat Besar, Sipit, Cat Eye, Sendu, Tajam|0
+Iris (6 warna)|Cokelat, Hitam, Hazel, Abu-abu, Biru, Hijau|0
+Panorama salon pastel|Latar 360° ruang salon, cermin berlampu, dinding pink dan sage|2
+Leher|Leher penyambung kepala ke jubah|0
+Font IBM Plex Mono|Huruf nota estimasi dan pratinjau pesan WhatsApp|1`.split('\n').map((l,i)=>{const [n,f,s]=l.split('|');return{no:i+1,n,f,s:+s,pj:Math.floor(i/8)}});
+// fitur: nama | fungsi | cara akses
+const FIT=`Rail kategori|Enam tombol bulat untuk pindah kategori|Klik ikon
+Pilih gaya rambut|Botak, Panjang Curly, Bob, Layer Sebahu, Panjang Lurus, Ponytail|Klik kartu, panah kiri/kanan
+Warna rambut dan ombre|14 warna rambut dan warna ujung, pratinjau langsung|Klik atau arahkan kursor, panah atas/bawah
+Acak gaya|Gaya, warna, kadang gradasi acak|Tombol dadu
+Warna kulit|35 warna kulit, 5 kelompok|Menu Kulit
+Jubah salon|Hitam Polos atau Batik Kawung|Menu Suasana
+Hidung (menu Wajah)|6 bentuk hidung|Menu Wajah, kartu hidung
+Mode cermin kamera|Webcam menyala, rambut 3D menempel di kepala pengguna|Menu Coba di wajahmu
+Pesan izin dan error kamera|Menjelaskan sebab kamera gagal menyala|Otomatis
+Pencahayaan|Salon Hangat dan Studio Terang, transisi halus|Menu Suasana
+Orbit 360° dan batas kamera|Putar dan zoom dengan batas sudut dan jarak|Seret, scroll, cubit
+Preset sudut kamera|Depan, Samping, Belakang, 3/4|Tombol sudut kiri bawah
+Putar otomatis dan zoom|Avatar berputar sendiri, perbesar dan perkecil|Tombol putar, + dan −
+Mulut (menu Wajah)|8 bentuk mulut|Menu Wajah, kartu mulut
+Panel samping dan tab|Panel pilihan per kategori, di HP bisa dibuka-tutup|Klik ikon rail, ketuk atau geser handle
+Klik objek di avatar|Klik rambut, wajah, atau jubah langsung membuka kategorinya|Klik atau ketuk objek 3D
+Estimasi biaya|Total dari gaya, pewarnaan menurut panjang, dan gradasi|Klik Estimasi biaya
+Booking WhatsApp|Pesan booking berisi pilihan dan total, buka WhatsApp salon|Tombol Booking via WhatsApp
+Konfigurasi salon mitra|Nama, kota, nomor WhatsApp, harga dalam satu berkas|Ubah src/config.js
+Bentuk wajah (menu Wajah)|6 bentuk wajah, perubahan dianimasikan|Menu Wajah, kartu bentuk wajah
+Alis (menu Mata)|7 bentuk alis|Menu Mata, kartu alis
+Layar loading|Animasi lampu cermin saat memuat|Otomatis
+Layar sambutan|Menyapa dan menanyakan nama untuk booking|Isi nama atau Lewati dulu
+Tampilan responsif untuk HP|Panel di bawah dan bisa dibuka-tutup|Otomatis
+Mata dan iris (menu Mata)|6 bentuk mata dan 6 warna iris|Menu Mata
+Acak wajah|Bentuk wajah, mata, iris, alis, hidung, mulut acak|Tombol dadu
+Tombol reset|Kembalikan pilihan, kamera, kategori ke awal|Ikon panah melingkar kanan atas
+Latar panorama dan kursi|Ruang salon 360° dengan kursi dan bayangan|Otomatis`.split('\n').map((l,i)=>{const [n,f,c]=l.split('|');return{no:i+1,n,f,c,pj:Math.floor(i/7)}});
+const KONSEP=[['Transformasi dan kontrol kamera','Hierarki kepala dan rambut, animasi bentuk wajah, OrbitControls dengan batas, preset sudut dengan koordinat bola dan easing.'],
+['Pencahayaan dan shading','Lampu tiga titik, hemisphere, environment map, shadow map, tone mapping ACES, shader rambut Kajiya-Kay, kulit PBR dengan sheen.'],
+['Pemetaan tekstur','UV planar untuk tekstur wajah dari Canvas, normal map pori dan kain, batik prosedural, panorama equirectangular, video kamera sebagai latar.'],
+['Interaktif','Raycasting pada rambut, wajah, jubah, pelacakan wajah MediaPipe untuk mode cermin, panel pilihan, estimasi biaya, booking WhatsApp.']];
+const TIM=[['Kartika Nana Naulita','5025241021','@K-naulita','Objek 9–16, menu 8–14','Shader rambut, Ponytail, kulit, pencahayaan, environment map, mulut, MediaPipe. Mode cermin, kamera, pencahayaan. Repositori GitHub, README, demo publik.'],
+['Safa Mashita','5025241022','@mashitaaa','Objek 1–8, menu 1–7','Kepala, telinga, Panjang Curly, jubah, kursi, tekstur kain, hidung, batik. Rail, gaya dan warna rambut, acak gaya, warna kulit, jubah. Video demo.'],
+['Devina Balqis Aurora','5025241034','@devinaaurora','Objek 17–24, menu 15–21','Bob, bentuk wajah, alis, thumbnail, latar video, lantai bayangan, font Plus Jakarta Sans dan Fraunces. Panel, klik objek, estimasi, booking, konfigurasi mitra. Halaman portofolio.'],
+['Via Hana Nurma Putri','5025241048','@hanaavia','Objek 25–32, menu 22–28','Layer Sebahu, Panjang Lurus, occluder, mata, iris, panorama, leher, font Plex Mono. Loading, sambutan, HP, acak wajah, reset. Laporan akhir.']];
+
+
+const KFILES=[['cameraRig.js','avatar.js','hair/hairManager.js'],['lighting.js','hair/hairMaterial.js','avatar.js'],['faceTexture.js','textures.js','backdrop.js'],['main.js','ui.js','faceCam.js']];
+const NODES=[['Rail kategori','Enam tombol bulat di sisi layar untuk pindah kategori.'],['Atur kamera','Putar 360°, zoom, preset sudut Depan, Samping, Belakang, 3/4, dan putar otomatis.'],['Klik objek di avatar','Klik rambut, wajah, atau jubah langsung membuka kategorinya.'],['Estimasi biaya','Total dari gaya, pewarnaan menurut panjang, dan gradasi. Dari sini lanjut ke booking WhatsApp.'],['Mode cermin','Webcam menyala dan rambut 3D menempel di kepala pengguna.'],['Reset','Mengembalikan pilihan, kamera, dan kategori ke kondisi awal.']];
+const CL=['var(--c0)','var(--c1)','var(--c2)','var(--c3)'];
+// konsep dan alur
+$('#konsep').innerHTML=KONSEP.map((k,i)=>`<div class="concept"><b>${i+1}</b><div><h3>${k[0]}</h3><p class="mut" style="margin:0">${k[1]}</p><div class="files">${KFILES[i].map(f=>`<code>${f}</code>`).join('')}</div></div></div>`).join('');
+// alur navigasi: tangkapan layar asli aplikasi, diputar otomatis; titik menunjukkan tombol yang dipakai
+const POS={"sambutan":[50.0,68.3],"rail1":[52.7,20.8],"rail2":[50.4,32.5],"rail3":[52.7,79.2],"kamera1":[13.7,93.8],"kamera2":[22.8,93.8],"kamera3":[30.1,93.8],"klik1":[29.2,50.0],"klik2":[49.3,55.8],"biaya1":[68.3,93.5],"biaya2":[50.0,85.1],"cermin":[50.4,67.5],"reset":[54.6,6.0]};
+const TUR=[['Layar sambutan','Isi nama atau lewati, lalu masuk ke scene salon.',['sambutan']],['Scene salon','Pusat semua menu: avatar 3D di kiri, panel pilihan di kanan.',['scene']]]
+ .concat(NODES.map((n,i)=>[n[0],n[1],[['rail1','rail2','rail3'],['kamera1','kamera2','kamera3'],['klik1','klik2'],['biaya1','biaya2'],['cermin'],['rail1:reset','reset']][i]]));
+const turBtn=$('#nodes'),gbr=[$('#turImg'),$('#turImg2')],titik=$('#titik');
+turBtn.innerHTML=TUR.map((t,i)=>`<button class="node" type="button" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
+let ke=0,fr=0,atas=0,jalan=!matchMedia('(prefers-reduced-motion:reduce)').matches,terlihat=false;
+function tampil(){const [nama,ket,daftar]=TUR[ke],[img,tanda=img]=daftar[fr].split(':');
+  atas^=1;gbr[atas].src=`assets/nav/${img}.webp`;gbr[atas].alt='Tampilan aplikasi: '+nama;gbr[atas].classList.add('on');gbr[atas^1].classList.remove('on');
+  const p=POS[tanda];titik.hidden=!p;if(p){titik.style.left=p[0]+'%';titik.style.top=p[1]+'%'}
+  turBtn.querySelectorAll('.node').forEach((b,i)=>b.setAttribute('aria-pressed',i===ke));$('#nodeHint').textContent=ket}
+const maju=()=>{if(++fr>=TUR[ke][2].length){fr=0;ke=(ke+1)%TUR.length}tampil()};
+const tombol=()=>$('#turMain').textContent=jalan?'Jeda':'Putar';
+turBtn.onclick=e=>{const b=e.target.closest('button');if(!b)return;ke=+b.dataset.i;fr=0;tampil();clearInterval(timer);timer=setInterval(detak,1800)};
+$('#layar').onclick=maju;$('#turMain').onclick=()=>{jalan=!jalan;tombol()};
+const detak=()=>{if(jalan&&terlihat)maju()};
+let timer=setInterval(detak,1800);
+new IntersectionObserver(e=>{terlihat=e[0].isIntersecting},{threshold:.3}).observe($('#layar'));
+tombol();tampil();
+// tab
+function go(id){document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==id);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.p===id))}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.p)};
+// papan objek dan fitur
+OBJ.forEach(o=>{o.pj=[1,0,2,3][Math.floor((o.no-1)/8)]}); FIT.forEach(f=>{f.pj=[1,0,2,3][Math.floor((f.no-1)/7)]});
+const st={o:{src:-1,pj:-1,q:'',sel:-1},f:{pj:-1,q:'',sel:-1}};
+const chips=(el,labels,get,set)=>{el.innerHTML=labels.map((l,i)=>`<button class="chip" data-i="${i-1}" aria-pressed="${get()===i-1}">${esc(l)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(b)set(+b.dataset.i)}};
+const slip=(el,rows,title)=>{el.innerHTML=`<div style="font-size:11.5px;color:#6c6470">${esc(SALON.name)}</div><h3>${esc(title)}</h3>`+rows.map(r=>`<div class="k"><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('');el.classList.remove('print');void el.offsetWidth;el.classList.add('print');if(innerWidth<=820)el.scrollIntoView({behavior:'smooth',block:'nearest'})};
+function selO(i){st.o.sel=i;const o=OBJ[i];slip($('#so'),[['No',String(o.no)],['Fungsi',o.f],['Sumber',SRC[o.s][0]],['PJ',PJ[o.pj]]],o.n);drawO()}
+function selF(i){st.f.sel=i;const f=FIT[i];slip($('#sf'),[['No',String(f.no)],['Fungsi',f.f],['Akses',f.c],['PJ',PJ[f.pj]]],f.n);drawF()}
+function drawO(){const s=st.o;
+  chips($('#fo-src'),['Semua sumber',...SRC.map(x=>x[0].replace('&amp;','&'))],()=>s.src,v=>{s.src=v;drawO()});
+  chips($('#fo-pj'),['Semua anggota',...PJ],()=>s.pj,v=>{s.pj=v;drawO()});
+  if(!$('#fo-q')){const i=document.createElement('input');i.type='search';i.id='fo-q';i.placeholder='Cari objek…';i.setAttribute('aria-label','Cari objek');i.oninput=()=>{s.q=i.value.trim().toLowerCase();drawO()};$('#fo-pj').after(i);i.style.margin='4px 0 6px'}
+  let n=0;
+  $('#to').innerHTML=OBJ.map((o,i)=>{const ok=(s.src<0||o.s===s.src)&&(s.pj<0||o.pj===s.pj)&&(!s.q||(o.n+' '+o.f).toLowerCase().includes(s.q));n+=ok;return `<button class="tile${ok?'':' dim'}" data-i="${i}" style="--c:${CL[o.s]}" aria-pressed="${i===s.sel}"><i>${String(o.no).padStart(2,'0')}</i><b>${esc(o.n)}</b></button>`}).join('');
+  $('#co').textContent=`${n} dari 32 objek cocok. Warna garis: ${SRC.map(x=>x[0]).join(', ')} (berurutan merah, hijau, kuning, ungu).`;
+  $('#to').onclick=e=>{const b=e.target.closest('.tile');if(b)selO(+b.dataset.i)}}
+function drawF(){const s=st.f;
+  chips($('#ff'),['Semua anggota',...PJ],()=>s.pj,v=>{s.pj=v;drawF()});
+  if(!$('#ff-q')){const i=document.createElement('input');i.type='search';i.id='ff-q';i.placeholder='Cari fitur…';i.setAttribute('aria-label','Cari fitur');i.oninput=()=>{s.q=i.value.trim().toLowerCase();drawF()};$('#ff').after(i);i.style.margin='4px 0 6px'}
+  let n=0;
+  $('#tf').innerHTML=FIT.map((f,i)=>{const ok=(s.pj<0||f.pj===s.pj)&&(!s.q||(f.n+' '+f.f+' '+f.c).toLowerCase().includes(s.q));n+=ok;return `<button class="tile${ok?'':' dim'}" data-i="${i}" style="--c:${CL[f.pj]}" aria-pressed="${i===s.sel}"><i>${String(f.no).padStart(2,'0')}</i><b>${esc(f.n)}</b></button>`}).join('');
+  $('#cf').textContent=`${n} dari 28 fitur cocok. Penanggung jawab: Safa 1–7, Kartika 8–14, Devina 15–21, Via 22–28.`;
+  $('#tf').onclick=e=>{const b=e.target.closest('.tile');if(b)selF(+b.dataset.i)}}
+// tim + peta tugas
+const MC=[0,1,2,3]; let hl=-1;
+function drawT(){
+  $('#tim').innerHTML=TIM.map((t,i)=>`<button class="mem" data-i="${i}" style="--c:${CL[i]}" aria-pressed="${hl===i}"><h3>${t[0]}</h3><p class="mut sm" style="margin:0 0 6px">${t[1]}, ${t[2]}</p><p class="sm" style="margin:0 0 8px"><b>${t[3]}</b></p><p class="sm mut" style="margin:0 0 10px">${t[4]}</p><div class="sm">Kontribusi 25%</div><div class="meter"><i style="width:25%"></i></div></button>`).join('');
+  const own=(arr,per,kind)=>arr.map((_,n)=>{const m=[1,0,2,3][Math.floor(n/per)];const idx=TIM.findIndex((t,j)=>j===(m===1?1:m));return `<button data-k="${kind}" data-n="${n}" data-m="${idx}" style="--c:${CL[idx]}" class="${hl===idx?'on':''}" title="${kind==='o'?OBJ[n].n:FIT[n].n}">${n+1}</button>`}).join('');
+  $('#mapo').innerHTML=own(OBJ,8,'o');$('#mapf').innerHTML=own(FIT,7,'f');
+  ['#mapo','#mapf'].forEach(s=>$(s).classList.toggle('hl',hl>=0));
+  $('#legt').innerHTML=TIM.map((t,i)=>`<span style="--c:${CL[i]}">${t[0].split(' ')[0]}</span>`).join('');
+  $('#tim').onclick=e=>{const b=e.target.closest('.mem');if(b){hl=hl===+b.dataset.i?-1:+b.dataset.i;drawT()}};
+  const jump=e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n;if(b.dataset.k==='o'){go('p-obj');selO(n)}else{go('p-fit');selF(n)}scrollTo({top:0,behavior:'smooth'})};
+  $('#mapo').onclick=jump;$('#mapf').onclick=jump}
+drawO();drawF();drawT();selO(0);selF(0);
+// kalau dibuka sebagai pop-up di aplikasi: tombol "kembali" cukup menutup pop-up
+if(window.parent!==window){
+  document.documentElement.classList.add('embed');
+  const tutup=()=>parent.postMessage('tutup-laporan','*');
+  document.addEventListener('click',e=>{if(e.target.closest('a[href="index.html"]')){e.preventDefault();tutup()}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')tutup()});
+}
+// angka ringkasan: menghitung naik, dan bisa diklik untuk loncat ke bagiannya
+const hitung=()=>document.querySelectorAll('.stat b').forEach(b=>{const t0=performance.now();const f=t=>{const p=Math.max(0,Math.min(1,(t-t0)/1100));b.textContent=Math.round(b.dataset.n*(1-(1-p)**3))+b.dataset.s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+document.querySelector('.nums').onclick=e=>{const c=e.target.closest('[data-go]');if(!c)return;const id=c.dataset.go;go(id==='konsep'?'p-ring':id);$(id==='konsep'?'#konsep':'#tabs').scrollIntoView({behavior:'smooth',block:'center'})};
+// kotak interaktif: miring mengikuti kursor, kilau di titik kursor; konsep bisa dibuka-tutup
+const KOTAK='.siap .stat,.tile,.mem,.concept';
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+  let aktif=null;
+  const lepas=()=>{if(aktif){aktif.style.transform='';aktif=null}};
+  document.addEventListener('pointermove',e=>{
+    const k=e.target.closest(KOTAK);if(k!==aktif)lepas();if(!k)return;aktif=k;
+    const r=k.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,m=k.matches('.concept')?3:10;
+    k.style.setProperty('--mx',x*100+'%');k.style.setProperty('--my',y*100+'%');
+    k.style.transform=`perspective(600px) rotateX(${(.5-y)*m}deg) rotateY(${(x-.5)*m}deg) translateY(-5px)`});
+  document.documentElement.addEventListener('pointerleave',lepas);
+}
+document.querySelectorAll('.concept').forEach(c=>{c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-expanded','false');
+  const t=()=>c.setAttribute('aria-expanded',c.classList.toggle('buka'));
+  c.onclick=t;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
+// amplop pembuka
+const env=$('#env');const skip=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const close=()=>{if(env.classList.contains('gone'))return;env.classList.add('gone');document.body.classList.add('siap');if(!skip)hitung()};
+if(skip)close();else{setTimeout(()=>env.classList.add('open'),500);setTimeout(close,2100);env.onclick=close}
+</script>
+</body>
+</html>
