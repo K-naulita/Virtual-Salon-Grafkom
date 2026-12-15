@@ -1,0 +1,83 @@
+[
+  {
+    "gaya": "curly",
+    "sumber": "generator JS src/hair/hairMesh.js",
+    "vertex": 228369,
+    "bagian": {
+      "depan": 42907,
+      "atas": 59457,
+      "kiri": 47812,
+      "kanan": 46465,
+      "belakang": 31728
+    },
+    "segitiga": 449560,
+    "kbDariBlender": null,
+    "kbMeshopt": 3092.3,
+    "kbMeshoptGzip": 1684.4
+  },
+  {
+    "gaya": "bob",
+    "sumber": "Blender blender/out/bob.glb",
+    "vertex": 146665,
+    "bagian": {
+      "atas": 42098,
+      "belakang": 17587,
+      "depan": 24451,
+      "kanan": 31992,
+      "kiri": 30537
+    },
+    "segitiga": 278640,
+    "kbDariBlender": 10805.9,
+    "kbMeshopt": 1906.9,
+    "kbMeshoptGzip": 927.2
+  },
+  {
+    "gaya": "layer",
+    "sumber": "Blender blender/out/layer.glb",
+    "vertex": 185529,
+    "bagian": {
+      "atas": 51064,
+      "belakang": 23319,
+      "depan": 31610,
+      "kanan": 40869,
+      "kiri": 38667
+    },
+    "segitiga": 356040,
+    "kbDariBlender": 13688.5,
+    "kbMeshopt": 2391,
+    "kbMeshoptGzip": 1159.8
+  },
+  {
+    "gaya": "straight",
+    "sumber": "Blender blender/out/straight.glb",
+    "vertex": 188273,
+    "bagian": {
+      "atas": 51560,
+      "belakang": 23590,
+      "depan": 31961,
+      "kanan": 41517,
+      "kiri": 39645
+    },
+    "segitiga": 361528,
+    "kbDariBlender": 13892.2,
+    "kbMeshopt": 2423.5,
+    "kbMeshoptGzip": 1140.5
+  },
+  {
+    "gaya": "ponytail",
+    "sumber": "Blender blender/out/ponytail.glb",
+    "vertex": 216616,
+    "bagian": {
+      "atas": 27004,
+      "belakang": 8492,
+      "depan": 17809,
+      "ekor": 127391,
+      "kanan": 18155,
+      "kiri": 17765
+    },
+    "segitiga": 409584,
+    "kbDariBlender": 17374.7,
+    "kbMeshopt": 2862.6,
+    "kbMeshoptGzip": 1381.9
+  }
+]
