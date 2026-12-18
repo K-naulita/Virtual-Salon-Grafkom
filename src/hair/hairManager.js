@@ -35,9 +35,9 @@ export class HairManager {
     const make = (G) => {
       const axis = G.clone().sub(HAIR_COLLIDER.c).normalize();
       const tie = new THREE.Mesh(
-        new THREE.TorusGeometry(0.0125, 0.0038, 12, 32),
+        new THREE.TorusGeometry(0.024, 0.006, 12, 32),
         new THREE.MeshPhysicalMaterial({ color: '#c2405a', roughness: 0.35, clearcoat: 0.6 }));
-      tie.position.copy(G).addScaledVector(axis, 0.01);
+      tie.position.copy(G).addScaledVector(axis, 0.014);
       tie.lookAt(tie.position.clone().add(axis));
       tie.castShadow = true;
       tie.visible = false;
